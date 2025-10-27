@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bikers Hub — Full Menu</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style2.css">
+  <style>
+
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    #menu {
+      padding: 80px 20px;
+    }
+
+    .menu-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 10px;
+      color: #bfa14f;
+    }
+
+    .gold-line {
+      width: 60px;
+      height: 3px;
+      background: #bfa14f;
+      margin: 0 auto 25px;
+    }
+
+    .menu-desc {
+      text-align: center;
+      color: #ccc;
+      margin-bottom: 30px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+      margin-bottom: 60px;
+    }
+
+    .menu-card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(255, 191, 79, 0.2);
+      transition: all 0.3s ease;
+      border: 1px solid #bfa14f33;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(255, 191, 79, 0.4);
+    }
+
+    .menu-card h4 {
+      font-family: 'Playfair Display', serif;
+      color: #bfa14f;
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #bfa14f;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+
+    .menu-item strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .small-text {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    .price {
+      font-weight: 600;
+      color: #bfa14f;
+      margin-left: 15px;
+      white-space: nowrap;
+    }
+
+    /* Buttons section */
+    .menu-buttons {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .menu-buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      background: #bfa14f;
+      color: #111;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .menu-buttons a:hover {
+      background: #9b833b;
+      color: #fff;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">TFF</div>
+        <div>
+          <h1>The Flavour Fusion</h1>
+          <div class="subtitle">Fine Dining • Modern Classics</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="reserve.html">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- Full Menu Section -->
+  <main>
+    <section id="menu" class="fade-in menu-section">
+      <h3 class="menu-title">Full Menu</h3>
+      <div class="gold-line"></div>
+      <p class="muted menu-desc">
+        Explore our broad menu — from small plates to indulgent mains and decadent desserts.<br>
+        All dishes are crafted with care and sourced responsibly.
+      </p>
+
+      <!-- First Grid -->
+      <div class="menu-grid">
+        <!-- Starters -->
+        <div class="menu-card">
+          <h4>Starters</h4>
+          <div class="menu-item"><div><strong>Beetroot Tartare</strong><div class="small-text">smoked goat cheese • pistachio</div></div><div class="price">₹320</div></div>
+          <div class="menu-item"><div><strong>Seared Scallops</strong><div class="small-text">citrus beurre blanc</div></div><div class="price">₹620</div></div>
+          <div class="menu-item"><div><strong>Foie Gras Torchon</strong><div class="small-text">brioche • fig compote</div></div><div class="price">₹950</div></div>
+          <div class="menu-item"><div><strong>Truffle Arancini</strong><div class="small-text">parmesan • saffron aioli</div></div><div class="price">₹420</div></div>
+        </div>
+
+        <!-- Main Course -->
+        <div class="menu-card">
+          <h4>Main Course</h4>
+          <div class="menu-item"><div><strong>Black Garlic Wagyu</strong><div class="small-text">12 oz wagyu • black garlic jus</div></div><div class="price">₹2850</div></div>
+          <div class="menu-item"><div><strong>Truffle Lobster Pasta</strong><div class="small-text">house-made tagliolini</div></div><div class="price">₹1750</div></div>
+          <div class="menu-item"><div><strong>Miso-Glazed Salmon</strong><div class="small-text">yuzu emulsion • edamame</div></div><div class="price">₹1350</div></div>
+          <div class="menu-item"><div><strong>Charred Lamb Rack</strong><div class="small-text">mint gremolata • dauphinoise</div></div><div class="price">₹1650</div></div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card">
+          <h4>Desserts & Beverages</h4>
+          <div class="menu-item"><div><strong>Chocolate Fondant</strong><div class="small-text">vanilla bean ice cream</div></div><div class="price">₹520</div></div>
+          <div class="menu-item"><div><strong>Yuzu Panna Cotta</strong><div class="small-text">candied citrus</div></div><div class="price">₹380</div></div>
+          <div class="menu-item"><div><strong>Barrel-Aged Negroni</strong><div class="small-text">single-serve</div></div><div class="price">₹750</div></div>
+          <div class="menu-item"><div><strong>Sommelier Pairing</strong><div class="small-text">per course</div></div><div class="price">₹1200</div></div>
+        </div>
+      </div>
+
+      <!-- Second Grid -->
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h4>Small Plates</h4>
+          <div class="menu-item"><div><strong>Smoked Aubergine Dip</strong><div class="small-text">warm flatbread</div></div><div class="price">₹280</div></div>
+          <div class="menu-item"><div><strong>Crispy Calamari</strong><div class="small-text">lemon aioli</div></div><div class="price">₹430</div></div>
+          <div class="menu-item"><div><strong>Heritage Tomato Salad</strong><div class="small-text">burrata • basil oil</div></div><div class="price">₹360</div></div>
+          <div class="menu-item"><div><strong>Charred Broccolini</strong><div class="small-text">ricotta salata • chili</div></div><div class="price">₹300</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>From the Grill</h4>
+          <div class="menu-item"><div><strong>Ribeye 10oz</strong><div class="small-text">herb butter</div></div><div class="price">₹1490</div></div>
+          <div class="menu-item"><div><strong>Grilled Octopus</strong><div class="small-text">smoked paprika</div></div><div class="price">₹980</div></div>
+          <div class="menu-item"><div><strong>BBQ Pork Belly</strong><div class="small-text">caramelized apple</div></div><div class="price">₹650</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>Vegetarian</h4>
+          <div class="menu-item"><div><strong>Wild Mushroom Risotto</strong><div class="small-text">parmesan tuile</div></div><div class="price">₹720</div></div>
+          <div class="menu-item"><div><strong>Cauliflower Steak</strong><div class="small-text">romesco • herb oil</div></div><div class="price">₹560</div></div>
+          <div class="menu-item"><div><strong>Gnocchi Pomodoro</strong><div class="small-text">heirloom tomato</div></div><div class="price">₹620</div></div>
+        </div>
+      </div>
+
+      <!-- Third Grid -->
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h4>Soups & Salads</h4>
+          <div class="menu-item"><div><strong>Lobster Bisque</strong><div class="small-text">cream • cognac • chive</div></div><div class="price">₹680</div></div>
+          <div class="menu-item"><div><strong>French Onion Soup</strong><div class="small-text">gruyère • crouton</div></div><div class="price">₹450</div></div>
+          <div class="menu-item"><div><strong>Mixed Greens Salad</strong><div class="small-text">arugula • cherry tomato • balsamic vinaigrette</div></div><div class="price">₹320</div></div>
+          <div class="menu-item"><div><strong>Caesar Salad</strong><div class="small-text">romaine • parmesan • anchovy dressing</div></div><div class="price">₹380</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>Seafood Specials</h4>
+          <div class="menu-item"><div><strong>Pan-Seared Halibut</strong><div class="small-text">lemon beurre blanc • asparagus</div></div><div class="price">₹1450</div></div>
+          <div class="menu-item"><div><strong>Grilled King Prawns</strong><div class="small-text">garlic butter • chili flakes</div></div><div class="price">₹1350</div></div>
+          <div class="menu-item"><div><strong>Seafood Paella</strong><div class="small-text">saffron rice • mussels • clams • prawns</div></div><div class="price">₹1650</div></div>
+          <div class="menu-item"><div><strong>Crab Cakes</strong><div class="small-text">remoulade • micro herbs</div></div><div class="price">₹780</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>Signature Cocktails & Beverages</h4>
+          <div class="menu-item"><div><strong>Aurum Martini</strong><div class="small-text">gin • elderflower • lemon twist</div></div><div class="price">₹650</div></div>
+          <div class="menu-item"><div><strong>Smoky Old Fashioned</strong><div class="small-text">bourbon • smoked sugar cube • orange peel</div></div><div class="price">₹700</div></div>
+          <div class="menu-item"><div><strong>Herbal Spritz</strong><div class="small-text">prosecco • basil syrup • soda</div></div><div class="price">₹550</div></div>
+          <div class="menu-item"><div><strong>Mocktails</strong><div class="small-text">seasonal fruit blends • mint</div></div><div class="price">₹450</div></div>
+        </div>
+      </div>
+
+      <!-- Fourth Grid -->
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h4>Breakfast & Brunch</h4>
+          <div class="menu-item"><div><strong>Avocado Toast</strong><div class="small-text">sourdough • poached eggs • cherry tomatoes</div></div><div class="price">₹320</div></div>
+          <div class="menu-item8"><div><strong>Eggs Benedict</strong><div class="small-text">hollandaise • smoked salmon</div></div><div class="price">₹480</div></div>
+          <div class="menu-item"><div><strong>Belgian Waffles</strong><div class="small-text">berries • maple syrup • whipped cream</div></div><div class="price">₹350</div></div>
+          <div class="menu-item"><div><strong>Granola Bowl</strong><div class="small-text">yogurt • fruits • honey drizzle</div></div><div class="price">₹280</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>Vegan & Gluten-Free</h4>
+          <div class="menu-item"><div><strong>Quinoa Salad</strong><div class="small-text">roasted veggies • citrus vinaigrette</div></div><div class="price">₹400</div></div>
+          <div class="menu-item"><div><strong>Stuffed Bell Peppers</strong><div class="small-text">lentils • herbs • tomato sauce</div></div><div class="price">₹380</div></div>
+          <div class="menu-item"><div><strong>Zucchini Noodles</strong><div class="small-text">pesto • cherry tomatoes • pine nuts</div></div><div class="price">₹420</div></div>
+          <div class="menu-item"><div><strong>Vegan Chocolate Cake</strong><div class="small-text">coconut cream • berries</div></div><div class="price">₹350</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>Pizza & Flatbreads</h4>
+          <div class="menu-item"><div><strong>Margherita Pizza</strong><div class="small-text">tomato • mozzarella • basil</div></div><div class="price">₹550</div></div>
+          <div class="menu-item"><div><strong>Truffle Mushroom Flatbread</strong><div class="small-text">creamy truffle • arugula • parmesan</div></div><div class="price">₹650</div></div>
+          <div class="menu-item"><div><strong>BBQ Chicken Pizza</strong><div class="small-text">smoked chicken • red onions</div></div><div class="price">₹700</div></div>
+          <div class="menu-item"><div><strong>Vegan Mediterranean Flatbread</strong><div class="small-text">hummus • olives • roasted peppers</div></div><div class="price">₹600</div></div>
+        </div>
+
+        <div class="menu-card">
+          <h4>Chef’s Recommendations</h4>
+          <div class="menu-item"><div><strong>Pan-Seared Duck Breast</strong><div class="small-text">orange glaze • vegetables</div></div><div class="price">₹1850</div></div>
+          <div class="menu-item"><div><strong>Sea Bass en Papillote</strong><div class="small-text">white wine • herbs</div></div><div class="price">₹1600</div></div>
+          <div class="menu-item"><div><strong>Chef's Tasting Platter</strong><div class="small-text">5-course tasting</div></div><div class="price">₹2450</div></div>
+          <div class="menu-item"><div><strong>Chocolate Soufflé</strong><div class="small-text">vanilla ice cream</div></div><div class="price">₹650</div></div>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="menu-buttons">
+        <a href="index.html"> Back to Home</a>
+        <a href="reserve.html"> Reserve a Table</a>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

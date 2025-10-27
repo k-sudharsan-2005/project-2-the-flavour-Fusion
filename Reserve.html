@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flavour Fusion — Reserve a Table</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style2.css">
+
+  <style>
+  
+    body {
+      scroll-behavior: smooth;
+      background-color: #111;
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    header {
+      background: #111;
+    }
+
+    header nav ul li a {
+      color: #fff;
+    }
+
+    header nav ul li a.active {
+      color: #bfa14f;
+    }
+
+
+    /* Page container */
+    .reserve-page {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    /* Titles */
+    .reserve-page h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: #bfa14f;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .gold-line {
+      width: 60px;
+      height: 3px;
+      background: #bfa14f;
+      margin: 10px auto 30px;
+    }
+
+    /* Info boxes */
+    .reserve-info {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .reserve-info p {
+      margin-bottom: 10px;
+      color: #ddd;
+      line-height: 1.6;
+    }
+
+    .reserve-info .note {
+      color: #bbb;
+      font-size: 0.9rem;
+    }
+
+    /* Form styling */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 5px;
+      color: #bfa14f;
+      font-weight: 600;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: 1px solid #bfa14f44;
+      background: #222;
+      color: #fff;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: #bfa14f;
+      box-shadow: 0 0 10px #bfa14f33;
+    }
+
+    /* Buttons */
+    .reserve-cta {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .reserve-cta button {
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .cta {
+      background: #bfa14f;
+      color: #111;
+      margin-bottom: 20px;
+    }
+
+    .cta:hover {
+      background: #9b833b;
+      transform: translateY(-3px);
+      color: #fff;
+    }
+
+    .btn-outline {
+       background: #bfa14f;
+      color: #111;
+      margin-bottom: 20px;
+    }
+
+    .btn-outline:hover {
+      background: #bfa14f;
+      color: #111;
+      transform: translateY(-3px);
+    }
+
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">TFF</div>
+        <div>
+          <h1>The Flavour Fusion</h1>
+          <div class="subtitle">Fine Dining • Modern Classics</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reserve.html" class="active">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Reserve Section -->
+  <main class="reserve-page fade-in">
+    <h2>Reserve Your Table</h2>
+    <div class="gold-line"></div>
+
+    <div class="reserve-info fade-in">
+      <p>We look forward to hosting you! Please fill out the form below with your details. Our team will confirm
+        availability promptly.</p>
+      <p class="note"><strong>Note:</strong> For private dining, dietary requests, or large parties, please include
+        details in the notes section.</p>
+      <p class="note">All bookings are subject to confirmation. Reservations for the same day must be made at least
+        2 hours in advance.</p>
+    </div>
+
+    <!-- Reservation Form -->
+    <form class="fade-in">
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="John Doe">
+      </div>
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="john@example.com">
+      </div>
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+91 98765 43210">
+      </div>
+      <div class="field">
+        <label for="date">Date</label>
+        <input type="date" id="date">
+      </div>
+      <div class="field">
+        <label for="time">Time</label>
+        <input type="time" id="time">
+      </div>
+      <div class="field">
+        <label for="guests">Party Size</label>
+        <select id="guests">
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5+</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="seating">Seating Preference</label>
+        <select id="seating">
+          <option>Main Dining</option>
+          <option>Private Room</option>
+          <option>Outdoor / Terrace</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="dietary">Dietary Requirements / Allergies</label>
+        <textarea id="dietary" rows="3" placeholder="Vegetarian, Gluten-free, Allergies..."></textarea>
+      </div>
+      <div class="field">
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" rows="3" placeholder="Celebration, special requests, etc."></textarea>
+      </div>
+
+      <div class="reserve-cta">
+        <button class="cta" type="submit">Request Reservation</button>
+        <button class="btn-outline" type="button">Call • +91 98765 43210</button>
+      </div>
+    </form>
+
+
+    <div class="reserve-info fade-in">
+      <p><strong>Our Dining Hours:</strong> Mon — Sun • 12:00 — 23:00</p>
+      <p><strong>Location:</strong> 12 Golden Lane, City Central</p>
+      <p>We prioritize comfort, safety, and a memorable dining experience. We look forward to welcoming you to Bikers Hub!</p>
+    </div>
+  </main>
+</body>
+
+</html>
